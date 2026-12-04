@@ -1,26 +1,23 @@
 # laravelv/broadcasting
 
-Real-time primitives for Laravel V (`import broadcast`). `WebSocketServer`
-wraps `net.websocket` with ping management; channel authorization routes live
-in the skeleton (`routes/channels.v`).
+Real-time primitives for Laravel V (`import laravelv.broadcasting`).
+`WebSocketServer` wraps `net.websocket` with ping management; channel
+authorization routes live in the skeleton (`routes/channels.v`).
 
 ## Install
 
 ```sh
-mkdir -p .vmodules
-git clone https://github.com/laravelv/broadcasting .vmodules/broadcast
-git -C .vmodules/broadcast checkout v0.1.0
+mkdir -p .vmodules/laravelv
+git clone https://github.com/laravelv/broadcasting .vmodules/laravelv/broadcasting
+git -C .vmodules/laravelv/broadcasting checkout v0.1.0
 ```
-
-Note: the module name is `broadcast` (directory `broadcasting` is the repo).
-This avoids collisions with app-level channel code.
 
 ## Use
 
 ```v
-import broadcast
+import laravelv.broadcasting
 
-mut w := broadcast.new_websocket_server(8099, '/ws')
+mut w := broadcasting.new_websocket_server(8099, '/ws')
 w.set_ping_interval(10)
 w.on_message(fn (mut c websocket.Client, msg &websocket.Message) ! {})
 w.listen()!

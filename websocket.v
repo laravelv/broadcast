@@ -1,4 +1,4 @@
-module broadcast
+module broadcasting
 
 import net.websocket
 
