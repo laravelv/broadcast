@@ -1,4 +1,4 @@
-# laravel-v/broadcasting
+# laravelv/broadcasting
 
 Real-time primitives for Laravel V (`import broadcast`). `WebSocketServer`
 wraps `net.websocket` with ping management; channel authorization routes live
@@ -8,7 +8,7 @@ in the skeleton (`routes/channels.v`).
 
 ```sh
 mkdir -p .vmodules
-git clone https://github.com/laravel-v/broadcasting .vmodules/broadcast
+git clone https://github.com/laravelv/broadcasting .vmodules/broadcast
 git -C .vmodules/broadcast checkout v0.1.0
 ```
 

@@ -1,4 +1,4 @@
-# Agent Guide — laravel-v/broadcasting
+# Agent Guide — laravelv/broadcasting
 
 Standalone WebSocket package (`module broadcast`). Never block tests with
 `listen()` — assert configuration only. No Reverb-style server yet; channel
