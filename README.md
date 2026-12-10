@@ -11,7 +11,7 @@ authorization routes live in the skeleton (`routes/channels.v`).
 ```sh
 mkdir -p .vmodules/laravelv
 git clone https://github.com/laravelv/broadcast .vmodules/laravelv/broadcast
-git -C .vmodules/laravelv/broadcast checkout v0.7.0
+git -C .vmodules/laravelv/broadcast checkout v0.7.1
 ```
 
 ## Use
