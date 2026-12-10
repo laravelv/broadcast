@@ -1,6 +1,6 @@
-# Agent Guide — laravelv/broadcasting
+# Agent Guide — laravelv/broadcast
 
-Standalone WebSocket package (`module broadcasting`, `import laravelv.broadcasting`). Never block tests with
+Standalone WebSocket package (`module broadcast`, `import laravelv.broadcast`). Never block tests with
 `listen()` — assert configuration only. No Reverb-style server yet; channel
 auth stays in the skeleton until the server lands.
 

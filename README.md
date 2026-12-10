@@ -1,8 +1,8 @@
-# laravelv/broadcasting
+# laravelv/broadcast
 
-[![CI](https://github.com/laravelv/broadcasting/actions/workflows/ci.yml/badge.svg)](https://github.com/laravelv/broadcasting/actions/workflows/ci.yml) [![Version](https://img.shields.io/github/v/tag/laravelv/broadcasting)](https://github.com/laravelv/broadcasting/releases)
+[![CI](https://github.com/laravelv/broadcast/actions/workflows/ci.yml/badge.svg)](https://github.com/laravelv/broadcast/actions/workflows/ci.yml) [![Version](https://img.shields.io/github/v/tag/laravelv/broadcast)](https://github.com/laravelv/broadcast/releases)
 
-Real-time primitives for Laravel V (`import laravelv.broadcasting`).
+Real-time primitives for Laravel V (`import laravelv.broadcast`).
 `WebSocketServer` wraps `net.websocket` with ping management; channel
 authorization routes live in the skeleton (`routes/channels.v`).
 
@@ -10,16 +10,16 @@ authorization routes live in the skeleton (`routes/channels.v`).
 
 ```sh
 mkdir -p .vmodules/laravelv
-git clone https://github.com/laravelv/broadcasting .vmodules/laravelv/broadcasting
-git -C .vmodules/laravelv/broadcasting checkout v0.7.0
+git clone https://github.com/laravelv/broadcast .vmodules/laravelv/broadcast
+git -C .vmodules/laravelv/broadcast checkout v0.7.0
 ```
 
 ## Use
 
 ```v
-import laravelv.broadcasting
+import laravelv.broadcast
 
-mut w := broadcasting.new_websocket_server(8099, '/ws')
+mut w := broadcast.new_websocket_server(8099, '/ws')
 w.set_ping_interval(10)
 w.on_message(fn (mut c websocket.Client, msg &websocket.Message) ! {})
 w.listen()!
